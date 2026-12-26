@@ -1,18 +1,24 @@
 ![Satyam Kumar — AI and full-stack developer](./banner.svg)
 
-I build tools that help people inspect what an AI system is doing. My document assistant shows the passages behind an answer, and my MCP server measures how much context a tool response uses.
+**[Portfolio](https://satyamkumar68.github.io/satyamkumar68/) &nbsp; · &nbsp; [Try Finance Tracker](https://satyamkumar68.github.io/satyamkumar68/finance/) &nbsp; · &nbsp; [Browse repositories](https://github.com/satyamkumar68?tab=repositories)**
 
-### Selected work
+I build AI tools that make their answers easier to check. Two questions guide my work: **Which source supports this answer?** And **how much context does the tool response use?**
+
+### Engineering highlights
+
+**[Knowledge Copilot](https://github.com/satyamkumar68/Enterprise-Knowledge-Compliance-Copilot)** &nbsp; · &nbsp; Python, PostgreSQL, React  
+Read permissions filter the passages available to the model. In a [68-question local comparison](https://github.com/satyamkumar68/Enterprise-Knowledge-Compliance-Copilot/blob/main/eval/results/phase3_comparison.md), mean completion time fell from **12.59 s to 8.98 s**. [Explore three recorded responses](https://satyamkumar68.github.io/satyamkumar68/).
+
+**[Token-Optimized MCP Server](https://github.com/satyamkumar68/optimized-mcp-server)** &nbsp; · &nbsp; TypeScript, Node.js  
+I compared three encodings of the same six sample records. Compact JSON used **205 tokens**, YAML used **250**, and indented JSON used **308**. [Run the experiment](https://github.com/satyamkumar68/optimized-mcp-server/blob/main/benchmark.mjs).
+
+### More projects
 
 | Project | What to explore |
 | --- | --- |
-| [Knowledge & Compliance Copilot](https://github.com/satyamkumar68/Enterprise-Knowledge-Compliance-Copilot) | How PostgreSQL read permissions determine which passages a local model can use. |
-| [Token-Optimized MCP Server](https://github.com/satyamkumar68/optimized-mcp-server) | How Markdown extraction and token counting keep tool responses compact. |
-| [AI Resume Builder](https://github.com/satyamkumar68/AI-Resume-Builder) | How a React editor connects to an Express API and a Python service for job matching. |
-| [AI Startup Co-Founder Team](https://github.com/satyamkumar68/AI-Startup-Co-Founder-Team) | How five agents critique a business idea and compare their assumptions. |
+| [AI Resume Builder](https://github.com/satyamkumar68/AI-Resume-Builder) | A React editor, Express API and Python analysis service for job applications. |
+| [Startup Co-Founder Team](https://github.com/satyamkumar68/AI-Startup-Co-Founder-Team) | Five agents review a product idea. [Inspect a sample plan](https://github.com/satyamkumar68/AI-Startup-Co-Founder-Team/blob/main/examples/01_b2b_saas_dental_receptionist.json). |
+| [Finance Tracker](https://github.com/satyamkumar68/Finance-Tracker) | Browser-local budgets, transfer tests and an [interactive dashboard](https://satyamkumar68.github.io/satyamkumar68/finance/). |
+| [Online Examination System](https://github.com/satyamkumar68/online-exam-system) | A Java exam API and a separate Flask proctoring service. |
 
-### Beyond AI
-
-I also build web applications with Java and JavaScript. The [exam portal](https://github.com/satyamkumar68/online-exam-system) connects Spring Boot to a Flask proctoring service. [Finance Tracker](https://github.com/satyamkumar68/Finance-Tracker) plots spending trends in React and keeps data in the browser.
-
-[Browse all repositories →](https://github.com/satyamkumar68?tab=repositories)
+[Python learning projects](./LEARNING.md) · [Animated A* maze search](https://github.com/satyamkumar68/Syntecxhub_-Maze-Solver-using-A-Search)
