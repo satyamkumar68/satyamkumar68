@@ -18,6 +18,8 @@ I keep severity records together, filter by read permission in PostgreSQL, and c
 
 **[Explore the RAG pipeline →](https://satyamkumar68.github.io/satyamkumar68/knowledge-copilot.html#pipeline)** &nbsp; · &nbsp; [Read the SQL](https://github.com/satyamkumar68/Enterprise-Knowledge-Compliance-Copilot/blob/main/app/retrieval/retriever.py) &nbsp; · &nbsp; [Run the checks](https://github.com/satyamkumar68/Enterprise-Knowledge-Compliance-Copilot/actions)
 
+[Try Knowledge Copilot](https://satyam-knowledge-copilot.vercel.app/) · [Run a startup idea through five agents](https://satyam-startup-studio.vercel.app/)
+
 ## Other work
 
 - **[MCP Server](https://github.com/satyamkumar68/optimized-mcp-server)** — A TypeScript experiment measuring tool responses. On the same six records, compact JSON used 205 tokens, YAML 250 and indented JSON 308. [Reproduce the comparison](https://github.com/satyamkumar68/optimized-mcp-server/blob/main/benchmark.mjs).
