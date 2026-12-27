@@ -41,3 +41,33 @@ let [x,y]=point(u,v);ctx.beginPath();ctx.arc(x,y,5,0,Math.PI*2);ctx.fill();ctx.b
 }
 draw();new MutationObserver(draw).observe(root,{attributes:true,attributeFilter:['data-theme']})
 }
+const runs=[[1,20.3556,2.5919,true,false],[2,7.9635,0.0724,true,false],[3,14.0623,16.7137,false,false],[4,17.1383,0.0617,true,false],[5,8.8481,0.056,true,false],[6,14.4059,16.0419,false,false],[7,24.4632,0.0829,true,false],[8,15.1242,16.7397,false,false],[9,13.4371,15.8528,false,false],[10,14.2248,15.6108,false,false],[11,18.1031,0.0724,true,false],[12,11.1762,0.0837,true,false],[13,4.978,0.0811,true,false],[14,13.2732,0.0622,true,false],[15,30.6364,0.0642,true,false],[16,17.3708,0.0726,true,false],[17,15.1616,0.0718,true,false],[18,12.3018,14.495,false,false],[19,12.3612,12.3567,false,false],[20,15.8141,15.6318,false,false],[21,19.9575,17.914,false,false],[22,9.8627,12.4317,false,false],[23,12.9472,12.9778,false,false],[24,11.1708,11.3524,false,false],[25,14.8191,14.0637,false,false],[26,13.9077,13.7635,false,false],[27,12.7904,12.3374,false,false],[28,7.3778,7.7338,false,false],[29,10.5658,10.5482,false,false],[30,14.1917,13.8237,false,false],[31,8.0152,8.0939,false,false],[32,14.4187,15.2984,false,false],[33,12.1933,12.3847,false,false],[34,16.4784,0.0786,true,false],[35,7.3724,7.0063,false,false],[36,11.6933,12.1723,false,true],[37,7.6335,8.122,false,true],[38,6.4505,6.3576,false,true],[39,8.8055,8.8966,false,true],[40,6.5286,6.8934,false,true],[41,8.8088,8.6092,false,true],[42,7.3149,7.2067,false,true],[43,12.3466,12.5277,false,true],[44,9.2812,9.3547,false,true],[45,11.4485,11.6069,false,true],[46,7.8732,8.0105,false,true],[47,7.9106,7.9278,false,true],[48,5.1983,5.088,false,true],[49,9.9877,10.0158,false,true],[50,9.2435,9.3277,false,true],[51,8.5623,8.2558,false,true],[52,10.1325,10.2424,false,true],[53,9.0191,9.4107,false,true],[54,8.2025,7.9807,false,true],[55,10.708,10.7158,false,true],[56,9.2967,5.1848,false,true],[57,17.2754,17.2147,false,false],[58,10.9477,11.2186,false,false],[59,12.9579,13.4307,false,false],[60,11.1589,0.066,true,false],[61,41.862,0.065,true,false],[62,15.8509,15.215,false,false],[63,10.4478,10.6516,false,false],[64,10.9677,10.9986,false,false],[65,16.6214,16.0239,false,false],[66,11.2549,11.5735,false,false],[67,8.2602,8.1346,false,false],[68,14.9815,15.1887,false,false]]
+const questions={"2":"What is the maximum allowed duration for temporary break-glass access?","3":"Where are production database credentials forbidden from being shared?","9":"How fast must emergency deprovisioning occur for adverse employee departures?","15":"What is the response SLA for a Sev-1 incident?","22":"How long do engineering teams have to resolve action items resulting from a post-mortem?","34":"What happens during Sev-0 and Sev-1 incidents regarding ad-hoc team communications?","36":"What is the annual gym membership reimbursement allowance for employees?"}
+const chooser=document.querySelector('#timing-id')
+if(chooser){
+const show=()=>{
+const [id,first,last,extracted,abstained]=runs.find(r=>r[0]===Number(chooser.value))
+const kind=extracted?'Direct excerpt':abstained?'Qwen · declined':'Qwen · generated'
+document.querySelector('#trace-kind').textContent=kind
+document.querySelector('#trace-question').textContent=questions[id]||'Question '+id+' in the published evaluation set'
+document.querySelector('#trace-delta').textContent=Math.abs(last-first).toFixed(3)+' s '+(last>first?'slower':'faster')
+for(const [i,n] of [first,last].entries()){
+const el=document.getElementById('time-'+i)
+el.textContent=n.toFixed(3)+' s'
+el.previousElementSibling.firstElementChild.style.width=n/42*100+'%'
+}
+}
+chooser.onchange=show
+for(const btn of document.querySelectorAll('[data-id]'))btn.onclick=()=>{chooser.value=btn.dataset.id;show()}
+show()
+}
+const shots=document.querySelectorAll('[data-shot]')
+for(const button of shots)button.onclick=()=>{
+for(const b of shots)b.setAttribute('aria-pressed',String(b===button))
+const reply=button.dataset.shot==='15'
+const pic=document.querySelector('#screen')
+pic.src=reply?'incident.jpg':'abstention.jpg'
+pic.alt=reply?'Knowledge Copilot citing the incident playbook and a 30-minute response deadline':'Knowledge Copilot declining the gym reimbursement question'
+document.querySelector('#replay-caption').textContent=reply?'Question 15 · The response deadline is 30 minutes. Status updates are due every 60 minutes.':'Question 36 · No gym allowance appears in the corpus, so the assistant declines to give a number.'
+}
+
