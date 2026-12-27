@@ -1,6 +1,6 @@
 ![Satyam Kumar — AI engineer and full-stack developer](banner.svg)
 
-[Portfolio](https://satyamkumar68.github.io/satyamkumar68/) &nbsp; / &nbsp; [Résumé](https://satyamkumar68.github.io/satyamkumar68/resume.html) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/satyam-kumar-1912025113s) &nbsp; / &nbsp; [Email](mailto:satyam95672@gmail.com)
+[Portfolio](https://satyamkumar68.github.io/satyamkumar68/) &nbsp; / &nbsp; [Résumé](https://satyamkumar68.github.io/satyamkumar68/resume.html) · [PDF](https://satyamkumar68.github.io/satyamkumar68/Satyam-Kumar-Resume.pdf) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/satyam-kumar-1912025113s) &nbsp; / &nbsp; [Email](mailto:satyam95672@gmail.com)
 
 I’m Satyam, an AI and Data Science student in Gurugram, India. I build retrieval-augmented generation (RAG) systems and AI agents. My favorite questions to debug are the ones where the model gives a plausible answer from the wrong passage.
 
