@@ -20,3 +20,4 @@ nav{position:sticky;top:0;background:color-mix(in srgb,var(--paper) 91%,transpar
 @media(prefers-reduced-motion:no-preference){.rise{transition:opacity .65s,translate .65s}.waiting{opacity:0;translate:0 20px}.hero>div>*,.intro,.sculpture{animation:arrive .72s both}.hero h1{animation-delay:.08s}.hero p{animation-delay:.16s}.hero .social{animation-delay:.24s}@keyframes arrive{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}}
 @media(prefers-reduced-motion:reduce),print{*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.waiting{opacity:1;translate:none}}
 @media print{nav{position:static}}
+@media(max-width:425px){.hero .social{display:grid;grid-template-columns:auto auto auto;justify-content:start;gap:13px 20px}.hero .social .primary{grid-column:1/-1;justify-self:start;padding:10px 18px}.hero .social a{font-size:14px}}
